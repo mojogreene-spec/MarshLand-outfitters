@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b9a7d"/><stop offset="1" stop-color="#d8c9a9"/></linearGradient></defs>
+    <rect width="640" height="520" fill="url(#g)"/>
+    <path d="M0 430 Q150 385 300 430 T640 420 V520 H0Z" fill="#395c50" opacity=".75"/>
+    <path d="M0 455 Q160 420 320 455 T640 450" fill="none" stroke="#dce3d9" stroke-width="4" opacity=".7"/>
+    <g><path d="M245 150 L185 205 L220 250 L255 225 L255 410 L385 410 L385 225 L420 250 L455 205 L395 150 L350 180 L280 180Z" fill="#eee5d0" stroke="#243d35" stroke-width="7"/>
+        <path d="M280 180 Q320 205 350 180" fill="none" stroke="#243d35" stroke-width="6"/>
+        <path d="M320 235 q-45 -35 -55 8 q55 5 55 48 q0 -43 55 -48 q-10 -43 -55 -8Z" fill="#68808a" stroke="#243d35" stroke-width="4"/>
+        <text x="320" y="330" text-anchor="middle" font-size="22" font-family="Georgia" font-style="italic" font-weight="bold" fill="#243d35">MarshLand</text>
+        <text x="320" y="352" text-anchor="middle" font-size="10" letter-spacing="4" font-family="Arial" fill="#243d35">OUTFITTERS</text></g>
+    </svg>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MarshLand Outfitters</title>
+<meta name="description" content="MarshLand Outfitters — country roots, coastal soul. Hats, shirts, hoodies and everyday gear.">
+<style>
+:root{
+  --cream:#f5f0e5; --sand:#dfcfad; --green:#24483b; --dark:#172c26;
+  --blue:#6e9294; --white:#fffdf7; --orange:#bd7548;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--dark);line-height:1.5}
+a{text-decoration:none;color:inherit}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;background:var(--white);position:sticky;top:0;z-index:10;border-bottom:1px solid #ddd3bd}
+.logo{display:flex;align-items:center;max-width:360px}.logo img{display:block;width:100%;height:auto;max-height:68px;object-fit:contain}
+.logo span{color:var(--orange)}
+.navlinks{display:flex;gap:28px;font-size:14px;font-weight:bold;text-transform:uppercase;letter-spacing:1px}
+.hero{min-height:78vh;display:grid;place-items:center;text-align:center;padding:80px 20px;background:
+linear-gradient(rgba(23,44,38,.45),rgba(23,44,38,.58)),
+linear-gradient(135deg,#789694,#d4c49f 55%,#b77b55)}
+.hero-inner{max-width:800px;color:white}
+.badge{display:inline-block;border:1px solid rgba(255,255,255,.65);padding:8px 16px;border-radius:30px;text-transform:uppercase;letter-spacing:3px;font-size:11px;margin-bottom:24px}
+h1{font:900 clamp(52px,10vw,105px)/.9 Georgia,serif;text-transform:uppercase}
+.hero p{font-size:20px;max-width:600px;margin:26px auto 34px}
+.btn{display:inline-block;background:var(--orange);color:white;padding:15px 28px;border-radius:3px;font-weight:bold;text-transform:uppercase;letter-spacing:1.5px}
+section{padding:80px 6%}
+.section-head{text-align:center;max-width:650px;margin:0 auto 45px}
+.section-head h2{font:900 44px Georgia,serif;text-transform:uppercase}
+.section-head p{margin-top:12px;color:#5d665f}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1150px;margin:auto}
+.card{background:var(--white);border:1px solid #ded5c2;overflow:hidden}
+.product-img{height:300px;display:grid;place-items:center;position:relative;background:linear-gradient(145deg,#d7c9ab,#829b98)}
+.product-img.dark{background:linear-gradient(145deg,#294e42,#172c26)}
+.product-img.blue{background:linear-gradient(145deg,#9bb2ad,#587d80)}
+.product-img:after{content:"";width:155px;height:190px;background:rgba(255,253,247,.92);border-radius:45% 45% 8px 8px;box-shadow:0 12px 25px rgba(0,0,0,.15)}
+.product-img.dark:after{background:#eee9dc}
+.product-img.blue:after{background:#f4e9d0}
+.card-info{padding:22px}
+.card-info h3{font:700 22px Georgia,serif}
+.price{margin-top:8px;font-weight:bold;color:var(--orange)}
+.story{background:var(--green);color:white;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.story h2{font:900 50px Georgia,serif;text-transform:uppercase;line-height:1}
+.story p{color:#dbe3dc;margin:20px 0;font-size:17px}
+.story-art{min-height:350px;background:linear-gradient(145deg,#b7aa86,#6e9294);display:grid;place-items:center}
+.story-art div{border:2px solid rgba(255,255,255,.7);padding:35px;text-align:center;color:white;font:900 36px Georgia,serif}
+.cta{text-align:center;background:var(--sand)}
+.cta h2{font:900 46px Georgia,serif;text-transform:uppercase}
+footer{background:var(--dark);color:#d9dfd8;padding:45px 6%;display:flex;justify-content:space-between;gap:30px}
+footer strong{font:22px Georgia,serif;color:white}
+footer small{color:#aeb9b1}
+@media(max-width:750px){ .logo{max-width:250px}.logo img{max-height:58px}
+ .navlinks{display:none}.products,.story{grid-template-columns:1fr}
+ .hero{min-height:72vh}.story-art{min-height:260px}section{padding:60px 5%}
+ .section-head h2,.cta h2{font-size:36px}.story h2{font-size:40px}footer{flex-direction:column}
+}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#" aria-label="MarshLand Outfitters"><img src="marshland-logo.png" alt="MarshLand Outfitters logo"></a>
+  <div class="navlinks"><a href="shop.html">Shop</a><a href="#story">Our Story</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badge">Country roots • Coastal soul</div>
+    <h1>MarshLand<br>Outfitters</h1>
+    <p>Gear for backroads, boat ramps, beach days and everywhere in between.</p>
+    <a class="btn" href="shop.html">Shop the drop</a>
+  </div>
+</header>
+
+<section id="shop">
+  <div class="section-head">
+    <h2>Made for the good life.</h2>
+    <p>Simple, laid-back pieces inspired by marsh grass, salty air, country roads and long summer nights.</p>
+  </div>
+  <div class="products">
+    <article class="card">
+      <div class="product-img"></div>
+      <div class="card-info"><h3>MarshLand Rope Hat</h3><div class="price">$30.00</div></div>
+    </article>
+    <article class="card">
+      <div class="product-img dark"></div>
+      <div class="card-info"><h3>Coastal Logo Tee</h3><div class="price">$28.00</div></div>
+    </article>
+    <article class="card">
+      <div class="product-img blue"></div>
+      <div class="card-info"><h3>Marsh Hoodie</h3><div class="price">$55.00</div></div>
+    </article>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div>
+    <h2>From the marsh<br>to the shore.</h2>
+    <p>MarshLand Outfitters is built around a simple idea: make clothes that feel at home whether you're throwing a line in the water, cruising the coast, or kicking back after a long day.</p>
+    <a class="btn" href="#contact">Get in touch</a>
+  </div>
+  <div class="story-art"><div>MARSH<br>LAND<br>OUTFITTERS</div></div>
+</section>
+
+<section class="cta" id="contact">
+  <h2>Stay in the loop.</h2>
+  <p style="margin:12px auto 25px;max-width:520px">New drops, limited runs and a whole lot of good times. Follow along as MarshLand Outfitters gets rolling.</p>
+  <a class="btn" href="mailto:hello@marshlandoutfitters.com">Email us</a>
+</section>
+
+<footer>
+  <div><img src="marshland-logo.png" alt="MarshLand Outfitters" style="width:260px;max-width:100%;filter:brightness(0) invert(1);opacity:.95"><br><small>Country roots. Coastal soul.</small></div>
+  <small>© 2026 MarshLand Outfitters. All rights reserved.</small>
+</footer>
+</body>
+</html>
